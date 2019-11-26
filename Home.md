@@ -1,0 +1,2 @@
+# What is SMS Marketing?
+SMS marketing (short message service marketing) is a technique that uses permission-based text messaging to spread promotional messages. To receive text message specials, new product updates or more information, customers are usually required to opt in to an automated system by texting an initial short code.
